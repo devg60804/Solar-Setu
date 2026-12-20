@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-teal: #2F5D5A;
+  --color-teal-deep: #1F3F3D;
+  --color-ochre: #D9B363;
+  --color-alabaster: #F6F3EC;
+  --color-mist: #DCE8E4;
+  --color-ink: #17302E;
+  --color-line: #CFD8D3;
+}
+
+body {
+  @apply bg-alabaster text-ink font-body;
+}

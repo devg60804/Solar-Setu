@@ -1,0 +1,1 @@
+- [Project Setup](memory/project-setup.md) — hook
